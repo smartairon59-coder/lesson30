@@ -1,0 +1,36 @@
+html{
+    
+    scroll-behavior:smooth;
+}
+body{
+    background:#252525;
+    font-family:'Gill sans','Gill Sans MT',Calibri,'trebuchet MS', sans-serif;
+}
+.m-heading{
+    font-family:'Times New Roman',Times,serif;
+}
+.text-white{
+    color:white;
+}
+.main-container{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    background-image:url(Penguin_Big_1h1oAO4.png);
+    background-attachment:fixed;
+    background-size:cover;
+}
+.main_row{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+.main_row h1{
+    font-size:5rem;
+}
+.main_row img{
+    width:auto;
+    height:100vh;
+}
